@@ -6,6 +6,10 @@
 
 **[官方網站](https://viruskingkk.github.io/junze-web/)** · **[服務與收費](https://viruskingkk.github.io/junze-web/services/#pricing)** · **[聯絡我們](https://viruskingkk.github.io/junze-web/contact/)**
 
+## 企業 IT 0→1 導入與顧問服務
+
+提供新創環境導入、地端搬雲、單次或月度技術顧問，以及網站上線合作。各方向的交付、驗收及計費方式請見[方案比較](https://viruskingkk.github.io/junze-web/services/#it-launch)。
+
 ## 核心服務
 
 | 服務 | 專業領域 | 參考起價（NT$） |
