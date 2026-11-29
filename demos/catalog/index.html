@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>零件型錄與詢價清單｜駿澤科技</title><link rel="stylesheet" href="../../assets/style.css">
+<style>label{display:block;margin:12px 0}select,input,button,textarea{font:inherit}input,select{padding:7px;width:100%}button{cursor:pointer}textarea{width:100%;height:9em;padding:12px}.btn{border:0}fieldset{border:0;margin:0;min-width:0}button:focus-visible{outline:3px solid #0891b2}</style>
+<header><nav><a class="logo" href="../../">駿澤科技</a><a href="../../portfolio/">返回技術作品</a></nav></header>
+<main class="wrap"><p>工業零件型錄 · 互動示範</p><h1>組一張詢價單</h1><p>挑選規格，輸入需要的件數。數量設為 0 即可移除品項。</p>
+<div class="grid" id="products"></div><section class="card"><h2>詢價摘要</h2><label for="summary">可複製文字</label><textarea id="summary" readonly></textarea><button class="btn" id="copy" disabled>複製詢價摘要</button><span role="status" id="status"></span></section>
+<p>品項為虛構示例，清單僅在本頁產生。</p><a class="btn" href="../../contact/?plan=業務商務網站建立">討論我的型錄網站 →</a></main>
+<script>
+const products = document.querySelector('#products');
+const summary = document.querySelector('#summary');
+const copy = document.querySelector('#copy');
+const status = document.querySelector('#status');
+for (const [name, specs] of [['不鏽鋼螺栓',['M6 × 20 mm','M8 × 30 mm']],['鋁擠型材',['20 × 20 mm','40 × 40 mm']],['深溝滾珠軸承',['608ZZ','6202ZZ']]]) {
+  const item = document.createElement('fieldset');
+  item.className = 'card';
+  item.dataset.name = name;
+  item.innerHTML = '<legend>'+name+'</legend><label>產品規格<select>'+specs.map(s=>'<option>'+s+'</option>').join('')+'</select></label><label>數量（件）<input type="number" min="0" max="99999" step="1" value="0"></label>';
+  products.append(item);
+}
+function refresh() {
+  status.textContent = '';
+  const lines = [];
+  for (const row of products.children) {
+    const count = row.querySelector('input');
+    if (!count.validity.valid) {
+      summary.value = '請輸入 0 至 99999 的整數件數。';
+      copy.disabled = true;
+      return;
+    }
+    if (count.valueAsNumber > 0) lines.push(row.dataset.name+'｜'+row.querySelector('select').value+'｜'+count.value+' 件');
+  }
+  summary.value = lines.length ? ['產品詢價', ...lines].join('\n') : '請先選擇品項與數量。';
+  copy.disabled = !lines.length;
+}
+products.addEventListener('input', refresh);
+copy.onclick = async () => {
+  try { await navigator.clipboard.writeText(summary.value); status.textContent = '已複製'; }
+  catch { summary.select(); status.textContent = '已選取文字，請手動複製。'; }
+};
+refresh();
+</script></html>
