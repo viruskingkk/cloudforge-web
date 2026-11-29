@@ -11,7 +11,7 @@
 | 服務 | 專業領域 | 參考起價（NT$） |
 |---|---|---:|
 | DevOps | CI/CD、自動化部署、Kubernetes、IaC、多雲架構 | 8,000／次 |
-| [CDN 加速與快取導入](https://viruskingkk.github.io/junze-web/services/#cdn) | 網站及下載加速、快取與回源規則、成效量測 | 依需求報價 |
+| [CDN 供應商媒合與技術協調](https://viruskingkk.github.io/junze-web/services/#cdn) | 依地區與流量媒合 CDN 業者、協助比價、上線對接與問題追蹤 | 依需求報價 |
 | SRE | 系統健檢、監控告警、可靠性改善、維護 | 6,000／月（基礎維護） |
 | Web | 響應式網站、品牌形象、SEO、持續交付 | 12,000／案 |
 | 業務商務網站建立 | 產品型錄、詢價入口、潛在客戶表單、B2B 商務網站及 CRM 串接評估 | 依需求報價 |
