@@ -1,3 +1,85 @@
 # 駿澤科技 JunZe Technology
 
-六頁靜態形象網站，使用 HTML/CSS/SVG。GitHub Pages 使用 main / root。無外部依賴。
+> 讓部署更可靠，讓網站更有價值。
+
+駿澤科技專注於 DevOps、SRE、雲端基礎架構與網站開發，協助新創及中小企業建立可維護、可擴展、可持續交付的數位服務。
+
+**[官方網站](https://viruskingkk.github.io/junze-web/)** · **[服務與收費](https://viruskingkk.github.io/junze-web/services/#pricing)** · **[聯絡我們](https://viruskingkk.github.io/junze-web/contact/)**
+
+## 核心服務
+
+| 服務 | 專業領域 | 參考起價（NT$） |
+|---|---|---:|
+| DevOps | CI/CD、自動化部署、Kubernetes、IaC、多雲架構 | 8,000／次 |
+| SRE | 系統健檢、監控告警、可靠性改善、維護 | 6,000／月（基礎維護） |
+| Web | 響應式網站、品牌形象、SEO、持續交付 | 12,000／案 |
+
+價格為參考起價，實際服務範圍及費用以書面報價為準。
+
+## 互動技術作品
+
+| Demo | 展示內容 |
+|---|---|
+| [CI/CD 部署與回滾](https://viruskingkk.github.io/junze-web/demos/cicd/) | 建置、測試、部署、健康檢查與版本回滾模擬 |
+| [SRE 監控儀表板](https://viruskingkk.github.io/junze-web/demos/monitor/) | 流量、CPU、延遲、錯誤率、故障告警與恢復 |
+| [響應式網站](https://viruskingkk.github.io/junze-web/demos/responsive/) | 手機、平板、桌面版面與頁面切換 |
+
+CI/CD 與 SRE 展示使用瀏覽器模擬資料，不連線真實生產環境，也不代表客戶實績。
+
+## 技術架構
+
+- 原生 HTML5、CSS3、JavaScript、SVG
+- 響應式設計與共用品牌樣式
+- Git 版本控制
+- GitHub Pages：由 main 分支根目錄發布
+- 靜態架構，無資料庫、無外部套件依賴
+
+## 專案結構
+
+```text
+junze-web/
+├── index.html
+├── services/index.html
+├── portfolio/index.html
+├── about/index.html
+├── contact/index.html
+├── privacy/index.html
+├── demos/
+│   ├── cicd/index.html
+│   ├── monitor/index.html
+│   └── responsive/index.html
+├── assets/
+│   ├── style.css
+│   ├── demo.css
+│   └── cloud.svg
+├── 404.html
+└── .nojekyll
+```
+
+## 本機預覽
+
+環境需有 Git 與 Python 3。
+
+```bash
+git clone https://github.com/viruskingkk/junze-web.git
+cd junze-web
+python -m http.server 8080
+```
+
+瀏覽 http://localhost:8080/ 即可預覽。部署與變更紀錄可在 [GitHub Actions](https://github.com/viruskingkk/junze-web/actions) 查閱。
+
+## 關於創辦人
+
+Albert.Chou 具備 13 年以上 IT 實務經驗、7 年以上 DevOps／SRE 經驗，涵蓋 AWS、GCP、Azure、阿里雲、騰訊雲與華為雲，以及地端基礎架構、容器化、自動化、監控與技術團隊管理。
+
+## 聯絡資訊
+
+- 聯絡人：Albert.Chou
+- 電話：[0935-264-549](tel:+886935264549)
+- Email：[viruskingkk@gmail.com](mailto:viruskingkk@gmail.com)
+- 初次需求諮詢 30 分鐘免費，正式技術服務另行報價。
+
+請勿在公開 Issues 提供密碼、憑證、個資或客戶機密。
+
+---
+© JunZe Technology 駿澤科技
