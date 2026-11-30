@@ -29,7 +29,7 @@
 |---|---|
 | [CI/CD 部署與回滾](https://viruskingkk.github.io/cloudforge-web/demos/cicd/) | 建置、測試、部署、健康檢查與版本回滾模擬 |
 | [SRE 監控儀表板](https://viruskingkk.github.io/cloudforge-web/demos/monitor/) | 流量、CPU、延遲、錯誤率、故障告警與恢復 |
-| [B2B 產品型錄](https://viruskingkk.github.io/cloudforge-web/demos/catalog/) | 產品規格、數量與詢價摘要 |
+| [B2B 購物車商城](https://viruskingkk.github.io/cloudforge-web/demos/catalog/) | 商品搜尋、規格、購物車、詢價結算 |
 | [響應式網站](https://viruskingkk.github.io/cloudforge-web/demos/responsive/) | 手機、平板、桌面版面與頁面切換 |
 
 CI/CD 與 SRE 展示使用瀏覽器模擬資料，不連線真實生產環境，也不代表客戶實績。
